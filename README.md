@@ -14,8 +14,9 @@ Aplikasi dashboard berbasis Laravel 13.8 untuk manajemen data toko, transaksi, d
 ```bash
 composer setup
 php artisan db:seed --class=UserSeeder
-import test-MySQL.sql ke phpmyadmin
 ```
+import test-MySQL.sql ke database `test_avian`
+
 
 `composer setup` menjalankan: install deps, generate key, migrate, npm install, build assets.
 
